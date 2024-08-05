@@ -2,3 +2,5 @@
 **.env
 **package-lock.json
 **dist
+config.bat
+node_modules
